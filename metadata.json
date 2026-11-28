@@ -1,0 +1,6 @@
+{
+  "name": "MUBZ AI",
+  "description": "Intelligent AI search engine, conversational assistant, coding lab, image discovery, and idea workspace.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
